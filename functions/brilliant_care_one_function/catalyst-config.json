@@ -1,0 +1,11 @@
+{
+	"deployment": {
+		"name": "brilliant_care_one_function",
+		"stack": "node20",
+		"type": "advancedio",
+		"env_variables": {}
+	},
+	"execution": {
+		"main": "bcone.js"
+	}
+}

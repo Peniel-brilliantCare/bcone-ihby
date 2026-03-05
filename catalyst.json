@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "targets": [
+      "brilliant_care_one_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "appsail": [
+    {
+      "source": ".",
+      "name": "BCONE"
+    }
+  ],
+  "slate": [
+    {
+      "name": "BCOne-nextjs",
+      "source": "/Users/bcadmin/BC_ONE_APP_Development/Developers/Peniel/bcone/BCOne-nextjs"
+    }
+  ]
+}

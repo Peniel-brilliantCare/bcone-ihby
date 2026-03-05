@@ -1,0 +1,10 @@
+export const ERROR_CODES = {
+  AUTH_REQUIRED: { code: "AUTH_REQUIRED", status: 401 },
+  AUTH_FORBIDDEN: { code: "AUTH_FORBIDDEN", status: 403 },
+  PATIENT_NOT_FOUND: { code: "PATIENT_NOT_FOUND", status: 404 },
+  PATIENT_DUPLICATE_PHONE: { code: "PATIENT_DUPLICATE_PHONE", status: 409 },
+  READING_NOT_FOUND: { code: "READING_NOT_FOUND", status: 404 },
+  READING_INVALID_VALUES: { code: "READING_INVALID_VALUES", status: 400 },
+  VALIDATION_ERROR: { code: "VALIDATION_ERROR", status: 400 },
+  INTERNAL_ERROR: { code: "INTERNAL_ERROR", status: 500 },
+};

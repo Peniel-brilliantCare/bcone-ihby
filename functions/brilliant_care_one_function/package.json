@@ -1,0 +1,9 @@
+{
+	"name": "brilliant_care_one_function",
+	"version": "1.0.0",
+	"main": "bcone.js",
+	"author": "p.tharmendra@brilliant.care",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}
